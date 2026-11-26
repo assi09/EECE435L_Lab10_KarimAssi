@@ -18,6 +18,8 @@ docker exec lab10-jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 Open `http://localhost:8080`, unlock Jenkins using the displayed password, and complete the initial setup. Create and run the job. The stages are Setup, Lint, Test, Coverage, Security Scan, and Deploy. Deploy copies the application into Jenkins' persistent home and smoke tests it; build artifacts are archived before workspace cleanup.
 
+The verified Jenkins run is build #2, which finished `SUCCESS`. Its full output is in `evidence/jenkins_build_2_console.txt`, and `Lab10_Report_Karim_Assi.docx` explains the pipeline changes and results.
+
 ## Local verification
 
 ```sh
