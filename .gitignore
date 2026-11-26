@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+test-results.xml
+bandit-report.json
+deployment/
+*.pyc
+.DS_Store
